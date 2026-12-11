@@ -78,6 +78,5 @@ not be published.
   line: no description body and no Co-Authored-By trailer.
 - `keepalive.yml` is run by hand from the monthly Teams reminder
   (`keepalive-reminder.yml`). Never automate the empty commit.
-- The working tree can show line-ending-only changes (WSL) to workflows, `LICENSE` and the
-  manifests. Don't commit those with stock changes.
+- `.gitattributes` normalises line endings to LF, as the checkout on WSL writes CRLF.
 - `repos.R` was a one-off backfill of 2024/2025 stocks; use `release_stocks.R`.
