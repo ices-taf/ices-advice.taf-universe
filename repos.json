@@ -1661,5 +1661,41 @@
         "name": "2026_whg.27.7a_assessment"
       }
     ]
+  },
+  {
+    "repo_name": "2026_ane.27.8",
+    "publish_after_utc": "2026-12-11 11:00",
+    "repos": [
+      {
+        "name": "2026_ane.27.8_assessment"
+      }
+    ]
+  },
+  {
+    "repo_name": "2026_ane.27.9aS",
+    "publish_after_utc": "2026-12-11 11:00",
+    "repos": [
+      {
+        "name": "2026_ane.27.9aS_assessment"
+      }
+    ]
+  },
+  {
+    "repo_name": "2026_pil.27.8abd",
+    "publish_after_utc": "2026-12-11 11:00",
+    "repos": [
+      {
+        "name": "2026_pil.27.8abd_assessment"
+      }
+    ]
+  },
+  {
+    "repo_name": "2026_pil.27.8c9a",
+    "publish_after_utc": "2026-12-11 11:00",
+    "repos": [
+      {
+        "name": "2026_pil.27.8c9a_assessment"
+      }
+    ]
   }
 ]

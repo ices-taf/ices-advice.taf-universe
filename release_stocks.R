@@ -17,10 +17,10 @@ library(jsonlite)
 # release settings -------------------------------------------------------------
 
 year <- 2026
-publish_after_utc <- "2026-10-30 08:00"
+publish_after_utc <- "2026-12-11 11:00"
 
 # stock codes, * is a wildcard
-stocks <- c("nep.fu.*", "nep.27.*", "whg.27.6a", "whg.27.7a", "lez.27.6b")
+stocks <- c("ane.27.8", "ane.27.9aS", "pil.27.8abd", "pil.27.8c9a", "pi.27.7", "pil.27.7")
 
 # repos with fewer functional lines of code than this are treated as templates
 min_code_lines <- 20

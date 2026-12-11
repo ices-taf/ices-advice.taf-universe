@@ -74,7 +74,8 @@ not be published.
 
 ## Conventions
 
-- Commit messages are short, with no Co-Authored-By trailer.
+- Commit messages and pull requests are succinct. A commit message is a single subject
+  line: no description body and no Co-Authored-By trailer.
 - `keepalive.yml` is run by hand from the monthly Teams reminder
   (`keepalive-reminder.yml`). Never automate the empty commit.
 - The working tree can show line-ending-only changes (WSL) to workflows, `LICENSE` and the
