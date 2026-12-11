@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-10-30T10:42:17Z",
+  "generated_at_utc": "2026-12-11T08:44:44Z",
   "sets": {
     "ices-advice/2026_her.27.6aS7bc": {
       "published_at_utc": "2026-04-30T16:36:55Z",
@@ -777,9 +777,9 @@
       }
     },
     "ices-advice/2026_bll.27.3a47de": {
-      "published_at_utc": "2026-10-30T10:37:57Z",
+      "published_at_utc": "2026-12-11T08:40:54Z",
       "sources": {
-        "ices-taf/2026_bll.27.3a47de_assessment": "97224c584e2fe49fedb3de96afd725bac9879a12"
+        "ices-taf/2026_bll.27.3a47de_assessment": "6aa4326bc59e5f900188abe9f9f30c5ec4a3b585"
       }
     },
     "ices-advice/2026_had.27.46a20": {
@@ -1060,9 +1060,9 @@
       }
     },
     "ices-advice/2026_nep.fu.2829": {
-      "published_at_utc": "2026-10-30T10:41:32Z",
+      "published_at_utc": "2026-12-11T08:44:04Z",
       "sources": {
-        "ices-taf/2026_nep.fu.2829_assessment": "ffcecb813335bc3aca01c1916689a422a901bad2"
+        "ices-taf/2026_nep.fu.2829_assessment": "30286459ae37720fb2ad1ad2dcf5fa072ff10871"
       }
     },
     "ices-advice/2026_nep.fu.32": {
@@ -1099,6 +1099,30 @@
       "published_at_utc": "2026-10-30T10:42:17Z",
       "sources": {
         "ices-taf/2026_whg.27.7a_assessment": "1094aa07b6f1ad8c60cc1e5cc76ada70b85ff3f4"
+      }
+    },
+    "ices-advice/2026_ane.27.8": {
+      "published_at_utc": "2026-12-11T08:44:22Z",
+      "sources": {
+        "ices-taf/2026_ane.27.8_assessment": "92d057120ef335eeb3b6acde29040d3c03c348b0"
+      }
+    },
+    "ices-advice/2026_ane.27.9aS": {
+      "published_at_utc": "2026-12-11T08:44:29Z",
+      "sources": {
+        "ices-taf/2026_ane.27.9aS_assessment": "92f537fcef2aef4681bbb68c0f87a861cedfbe6f"
+      }
+    },
+    "ices-advice/2026_pil.27.8abd": {
+      "published_at_utc": "2026-12-11T08:44:36Z",
+      "sources": {
+        "ices-taf/2026_pil.27.8abd_assessment": "4ee545a7f785fed28e37dcdf97305c8f24d55272"
+      }
+    },
+    "ices-advice/2026_pil.27.8c9a": {
+      "published_at_utc": "2026-12-11T08:44:44Z",
+      "sources": {
+        "ices-taf/2026_pil.27.8c9a_assessment": "fb8c1f616c82172c29808030e63251b73abb4980"
       }
     }
   }
