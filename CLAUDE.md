@@ -26,7 +26,9 @@ Publishes TAF assessment code from private repos in `ices-taf` to `ices-advice`.
 ```
 
 - `repo_name`: `{year}_{stock}`, the name of the repo in `ices-advice`
-- `publish_after_utc`: `"YYYY-MM-DD HH:MM"` in UTC, when the repo becomes public
+- `publish_after_utc`: `"YYYY-MM-DD HH:MM"` in UTC, after which the repo becomes public.
+  Use 08:00 on the release day: the daily run at 10:00 UTC then makes it public.
+  Publishing a little early is not a problem.
 - `repos[]`: source repos in `ices-taf`, usually `{year}_{stock}_assessment`, with optional
   - `subdir`: folder holding the TAF analysis, if not the repo root
   - `safe`: `true` if `boot/initial/data` can be published
@@ -38,7 +40,7 @@ Publishes TAF assessment code from private repos in `ices-taf` to `ices-advice`.
 create the repo from a template long before they push their code, and a skeleton must
 not be published.
 
-1. Edit the settings at the top of `release_stocks.R`: `year`, `publish_after_utc` and
+1. Edit the settings at the top of `release_stocks.R`: `year`, `release_date` and
    `stocks` (stock codes, `*` is a wildcard, e.g. `nep.fu.*`).
 2. Run the report (needs `gh auth status` with read access to `ices-taf`):
 

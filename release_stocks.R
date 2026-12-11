@@ -17,7 +17,9 @@ library(jsonlite)
 # release settings -------------------------------------------------------------
 
 year <- 2026
-publish_after_utc <- "2026-12-11 11:00"
+# release date, the repos go public at the daily visibility run at 10:00 UTC
+release_date <- "2026-12-11"
+publish_after_utc <- paste(release_date, "08:00")
 
 # stock codes, * is a wildcard
 stocks <- c("ane.27.8", "ane.27.9aS", "pil.27.8abd", "pil.27.8c9a", "pi.27.7", "pil.27.7")
